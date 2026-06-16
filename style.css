@@ -1,7 +1,20 @@
 body {
-    text-align: center;
-    font-family: 'NewspaperTitle';
+    display: flex;
+    flex-direction: column; /* Stacks everything vertically */
+    align-items: center;    /* Centers all content horizontally */
+    min-height: 100vh;      /* Takes up full screen height */
+    margin: 0;
+    padding: 20px;
+    gap: 30px;              /* Creates even spacing between sections */
     background-color: antiquewhite;
+}
+
+h1 {
+    font-family: 'NewspaperTitle';
+}
+
+h2 {
+    font-family: 'Subtitle';
 }
 
 a {
@@ -9,10 +22,44 @@ a {
     color:black;
 }
 
+p,li{  
+    font-family:'Courier New', Courier, monospace;
+    max-width: 800px;
+}
+
+#text {
+    display: flex; 
+    align-items:center;
+    justify-content:center;
+    flex-direction: column;
+}
+
 @font-face {
   font-family: 'NewspaperTitle';
   src: url('fonts/OPTIEngraversOldEnglish.otf') format('opentype');
-   font-weight: normal;
+  font-weight: normal;
   font-style: normal;
   font-display: swap; 
+}
+
+@font-face {
+    font-family: 'Subtitle';
+    src: url(fonts/Academy\ Engraved\ LET\ Fonts.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap; 
+}
+
+img {
+    max-width: 300px;
+    max-height: 500px;
+}
+
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:rgb(175, 169, 160);
+  padding: 1rem 2rem;
+  gap: 25px;  
 }
